@@ -1,5 +1,3 @@
-## Project Structure
-
 There are a few ways you can structure an *intl* project. The recommended method is to create a root folder, where all of your translations will be stored. By default, this is `src/assets/i18n`. 
 
 In the root of that folder, a file should exist for each supported locale, such as `en.json` or `es.json`. Optionally, adding an `index.json` file allows you to share data between all locales. This global file is a good place to define lazy-loaded routes and any shared global phrases (since these remain untranslated, it might make sense to put things like brand or product names here.)
