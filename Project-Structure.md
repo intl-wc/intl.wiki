@@ -1,4 +1,4 @@
-# Project Structure
+## Project Structure
 
 There are a few ways you can structure an *intl* project. The recommended method is to create a root folder, where all of your translations will be stored. By default, this is `src/assets/i18n`. 
 
@@ -14,7 +14,7 @@ src/assets/i18n/
 └── zh-cn.json
 ```
 
-## Routes
+### Routes
 As your application grows, you may find that the single-file-per-locale structure becomes more difficult to manage. By grouping translations together into *routes*, it becomes easier to reason about individual files. Each route should have a directory containing a json file for each supported locale.
 
 ```
@@ -33,7 +33,7 @@ src/assets/i18n/
 
 *intl* can automatically lazy-loads these routes when they are needed. To enable this, simply add a route definition to your global file.
 
-#### index.json
+##### index.json
 ```json
 {
     "profile": {
@@ -60,7 +60,7 @@ src/assets/i18n/
     └── profile.json
 ```
 
-#### index.json
+##### index.json
 ```json
 {
     "profile": {
