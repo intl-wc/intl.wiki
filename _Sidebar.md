@@ -1,6 +1,6 @@
 # Getting Started
-* [Installation](./installation.md)
-* [Project Structure](./project-structure.md)
+* [Installation](./Installation)
+* [Project Structure](./Project Structure)
 
 # Advanced
-* [Optimizing Performance](./performance.md)
+* [Optimizing Performance](./Performance)
